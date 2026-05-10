@@ -1,0 +1,57 @@
+# Simulink生成文件
+*.slxc
+*.mex*
+*.mdt
+
+# 调试文件
+*.core
+crashdumptemp/
+
+# Simulink构建文件
+slprj/
+_sfprj/
+_jitprj/
+
+# 编译生成文件
+uav_ip_speedgoat_udp_closed_loop_sg_rtw/
+*.o
+*.obj
+*.lib
+*.a
+
+# MATLAB临时文件
+*.asv
+*.mat
+*.mlx~
+*.m~
+*.bak
+*.swp
+
+# 日志文件
+*.log
+simulation_log_*.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.tmp
+
+# IDE配置
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 构建和依赖目录
+build/
+dist/
+node_modules/
+__pycache__/
+*.pyc
+
+# 其他不必要的文件
+*.aux
+*.fls
+*.fdb_latexmk
+.env
+.env.local
